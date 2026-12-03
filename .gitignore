@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+
+# Checkpoints, logs, and data
+checkpoints/
+runs/
+logs/
+*.pt
+*.pth
+*.npz
+*.npy
+*.csv
+
+# Jupyter / Colab
+.ipynb_checkpoints/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
